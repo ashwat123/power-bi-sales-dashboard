@@ -9,7 +9,6 @@ This Power BI project was created to analyze business performance through dynami
 * Interactive Dashboard
 * KPI Tracking
 * Sales & Performance Analysis
-* Data Cleaning & Transformation
 * Visual Storytelling
 * Business Insights Generation
 
@@ -17,7 +16,6 @@ This Power BI project was created to analyze business performance through dynami
 
 * Power BI
 * DAX
-* Power Query
 * Data Visualization
 * Business Analytics
 
